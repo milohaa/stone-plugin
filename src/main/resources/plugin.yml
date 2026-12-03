@@ -1,0 +1,4 @@
+name: StoneBricks
+version: '1.0'
+main: StoneBricks
+api-version: '1.21'
